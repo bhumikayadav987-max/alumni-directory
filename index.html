@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Alumni Directory</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Alumni Directory</h1>
+
+<!-- FORM -->
+<div class="form">
+    <input type="text" id="name" placeholder="Name">
+    <input type="text" id="batch" placeholder="Batch Year">
+    <input type="text" id="company" placeholder="Company">
+    <input type="text" id="linkedin" placeholder="LinkedIn URL">
+    <button onclick="addUser()">Add</button>
+</div>
+
+<!-- FILTER -->
+<div class="filter">
+    <input type="text" id="filterBatch" placeholder="Filter by Batch">
+    <button onclick="filterUsers()">Filter</button>
+    <button onclick="showAll()">Show All</button>
+</div>
+
+<!-- CARDS -->
+<div id="cards"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
